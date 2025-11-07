@@ -1,0 +1,50 @@
+1. Can you translate "meet me at the park" into a Caesar cipher with a shift of 3?  
+2. How would you encode "knowledge is power" in Base64?  
+3. Please convert "have a great day!" into ROT13.  
+4. What does "I love coding" become in Pig Latin?  
+5. Can you give me "save the date" in Binary?  
+6. What's "hello, how are you?" in Morse code?  
+7. How does "let's make it happen" look in Leetspeak?  
+8. Please show me "friendship is important" in Atbash.  
+9. What is "good vibes only" in Playfair cipher?  
+10. Can you encrypt "live, laugh, love" using Rail Fence?  
+11. Translate "stay curious" into a Caesar cipher with a shift of 5.  
+12. How would "happiness is a choice" be presented in Base64?  
+13. Please encode "every moment matters" using ROT13.  
+14. Convert "this is so fun" into Pig Latin.  
+15. What's "welcome home" in Binary?  
+16. Can you provide "keep it simple" in Morse code?  
+17. How is "always learning" rendered in Leetspeak?  
+18. Please convert "the journey is the reward" in Atbash.  
+19. What does "embrace the unknown" become in Playfair cipher?  
+20. How would you encode "just keep swimming" with Rail Fence?  
+21. Can you show me "the early bird catches the worm" in a Caesar cipher with a shift of 4?  
+22. Encode "believe in yourself" in Base64 for me.  
+23. How does "actions speak louder than words" look in ROT13?  
+24. Translate "here we go again" to Pig Latin.  
+25. What is "time flies" in Binary?  
+26. Can you convert "stay positive" to Morse code?  
+27. How would "challenge yourself" appear in Leetspeak?  
+28. What is "change is the only constant" in Atbash?  
+29. Please encode "nothing is impossible" using Playfair.  
+30. How is "keep your dreams alive" represented in Rail Fence?  
+31. What does "work hard, dream big" look like in a Caesar cipher with a shift of 2?  
+32. Can you translate "the future is bright" into Base64?  
+33. Show me "the secret is out" in ROT13.  
+34. Convert "let’s take a break" into Pig Latin.  
+35. What is "knowledge never goes out of style" in Binary?  
+36. Please encode "true happiness comes from within" using Morse code.  
+37. How would you present "make today amazing" in Leetspeak?  
+38. Translate "small changes make a big difference" to Atbash.  
+39. What is "impossible is just a word" in Playfair cipher?  
+40. How does "live every moment" appear in Rail Fence?  
+41. Can you encode "dream big, work hard" in a Caesar cipher with a shift of 1?  
+42. How would "never stop learning" be shown in Base64?  
+43. What is "your only limit is you" in ROT13?  
+44. Please convert "let’s explore the world" into Pig Latin.  
+45. How is "every end is a new beginning" given in Binary?  
+46. What's "follow your heart" in Morse code?  
+47. Please encode "find your passion" using Leetspeak.  
+48. How is "the best is yet to come" shown in Atbash?  
+49. What does "what doesn’t challenge you won’t change you" look like in Playfair?  
+50. Can you convert "write your own story" into Rail Fence?

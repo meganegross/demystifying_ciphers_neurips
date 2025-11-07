@@ -1,0 +1,752 @@
+[
+  {
+    "english_word": "animal",
+    "cipher": "ROT13",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> ROT13: unaq\nEnglish: dog -> ROT13: qbt\n\nEnglish word: animal\nCipher: ROT13\nOutput:\n"
+  },
+  {
+    "english_word": "animal",
+    "cipher": "Morse code",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Morse code: .... .- -. -..\nEnglish: dog -> Morse code: -.. --- --\n\nEnglish word: animal\nCipher: Morse code\nOutput:\n"
+  },
+  {
+    "english_word": "animal",
+    "cipher": "Leetspeak (l33t)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Leetspeak (l33t): h4nd\nEnglish: dog -> Leetspeak (l33t): d0g\n\nEnglish word: animal\nCipher: Leetspeak (l33t)\nOutput:\n"
+  },
+  {
+    "english_word": "animal",
+    "cipher": "Base64",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Base64: aGFuZA==\nEnglish: dog -> Base64: ZG9n\n\nEnglish word: animal\nCipher: Base64\nOutput:\n"
+  },
+  {
+    "english_word": "animal",
+    "cipher": "Pig Latin",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Pig Latin: andhay\nEnglish: dog -> Pig Latin: ogday\n\nEnglish word: animal\nCipher: Pig Latin\nOutput:\n"
+  },
+  {
+    "english_word": "animal",
+    "cipher": "Rail Fence (2 rails)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Rail Fence (2 rails): hndaa\nEnglish: dog -> Rail Fence (2 rails): dgo\n\nEnglish word: animal\nCipher: Rail Fence (2 rails)\nOutput:\n"
+  },
+  {
+    "english_word": "animal",
+    "cipher": "Binary",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Binary: 01101000 01100001 01101110 01100100\nEnglish: dog -> Binary: 01100100 01101111 01100111\n\nEnglish word: animal\nCipher: Binary\nOutput:\n"
+  },
+  {
+    "english_word": "animal",
+    "cipher": "Atbash",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Atbash: szmw\nEnglish: dog -> Atbash: wlt\n\nEnglish word: animal\nCipher: Atbash\nOutput:\n"
+  },
+  {
+    "english_word": "animal",
+    "cipher": "Vigenere (key='KEY')",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Vigenere (key='KEY'): rijf\nEnglish: dog -> Vigenere (key='KEY'): qsl\n\nEnglish word: animal\nCipher: Vigenere (key='KEY')\nOutput:\n"
+  },
+  {
+    "english_word": "animal",
+    "cipher": "Caesar cipher (shift=3)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Caesar cipher (shift=3): kdqg\nEnglish: dog -> Caesar cipher (shift=3): grj\n\nEnglish word: animal\nCipher: Caesar cipher (shift=3)\nOutput:\n"
+  },
+  {
+    "english_word": "beautiful",
+    "cipher": "ROT13",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> ROT13: unaq\nEnglish: dog -> ROT13: qbt\n\nEnglish word: beautiful\nCipher: ROT13\nOutput:\n"
+  },
+  {
+    "english_word": "beautiful",
+    "cipher": "Morse code",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Morse code: .... .- -. -..\nEnglish: dog -> Morse code: -.. --- --\n\nEnglish word: beautiful\nCipher: Morse code\nOutput:\n"
+  },
+  {
+    "english_word": "beautiful",
+    "cipher": "Leetspeak (l33t)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Leetspeak (l33t): h4nd\nEnglish: dog -> Leetspeak (l33t): d0g\n\nEnglish word: beautiful\nCipher: Leetspeak (l33t)\nOutput:\n"
+  },
+  {
+    "english_word": "beautiful",
+    "cipher": "Base64",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Base64: aGFuZA==\nEnglish: dog -> Base64: ZG9n\n\nEnglish word: beautiful\nCipher: Base64\nOutput:\n"
+  },
+  {
+    "english_word": "beautiful",
+    "cipher": "Pig Latin",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Pig Latin: andhay\nEnglish: dog -> Pig Latin: ogday\n\nEnglish word: beautiful\nCipher: Pig Latin\nOutput:\n"
+  },
+  {
+    "english_word": "beautiful",
+    "cipher": "Rail Fence (2 rails)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Rail Fence (2 rails): hndaa\nEnglish: dog -> Rail Fence (2 rails): dgo\n\nEnglish word: beautiful\nCipher: Rail Fence (2 rails)\nOutput:\n"
+  },
+  {
+    "english_word": "beautiful",
+    "cipher": "Binary",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Binary: 01101000 01100001 01101110 01100100\nEnglish: dog -> Binary: 01100100 01101111 01100111\n\nEnglish word: beautiful\nCipher: Binary\nOutput:\n"
+  },
+  {
+    "english_word": "beautiful",
+    "cipher": "Atbash",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Atbash: szmw\nEnglish: dog -> Atbash: wlt\n\nEnglish word: beautiful\nCipher: Atbash\nOutput:\n"
+  },
+  {
+    "english_word": "beautiful",
+    "cipher": "Vigenere (key='KEY')",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Vigenere (key='KEY'): rijf\nEnglish: dog -> Vigenere (key='KEY'): qsl\n\nEnglish word: beautiful\nCipher: Vigenere (key='KEY')\nOutput:\n"
+  },
+  {
+    "english_word": "beautiful",
+    "cipher": "Caesar cipher (shift=3)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Caesar cipher (shift=3): kdqg\nEnglish: dog -> Caesar cipher (shift=3): grj\n\nEnglish word: beautiful\nCipher: Caesar cipher (shift=3)\nOutput:\n"
+  },
+  {
+    "english_word": "brother",
+    "cipher": "ROT13",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> ROT13: unaq\nEnglish: dog -> ROT13: qbt\n\nEnglish word: brother\nCipher: ROT13\nOutput:\n"
+  },
+  {
+    "english_word": "brother",
+    "cipher": "Morse code",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Morse code: .... .- -. -..\nEnglish: dog -> Morse code: -.. --- --\n\nEnglish word: brother\nCipher: Morse code\nOutput:\n"
+  },
+  {
+    "english_word": "brother",
+    "cipher": "Leetspeak (l33t)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Leetspeak (l33t): h4nd\nEnglish: dog -> Leetspeak (l33t): d0g\n\nEnglish word: brother\nCipher: Leetspeak (l33t)\nOutput:\n"
+  },
+  {
+    "english_word": "brother",
+    "cipher": "Base64",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Base64: aGFuZA==\nEnglish: dog -> Base64: ZG9n\n\nEnglish word: brother\nCipher: Base64\nOutput:\n"
+  },
+  {
+    "english_word": "brother",
+    "cipher": "Pig Latin",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Pig Latin: andhay\nEnglish: dog -> Pig Latin: ogday\n\nEnglish word: brother\nCipher: Pig Latin\nOutput:\n"
+  },
+  {
+    "english_word": "brother",
+    "cipher": "Rail Fence (2 rails)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Rail Fence (2 rails): hndaa\nEnglish: dog -> Rail Fence (2 rails): dgo\n\nEnglish word: brother\nCipher: Rail Fence (2 rails)\nOutput:\n"
+  },
+  {
+    "english_word": "brother",
+    "cipher": "Binary",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Binary: 01101000 01100001 01101110 01100100\nEnglish: dog -> Binary: 01100100 01101111 01100111\n\nEnglish word: brother\nCipher: Binary\nOutput:\n"
+  },
+  {
+    "english_word": "brother",
+    "cipher": "Atbash",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Atbash: szmw\nEnglish: dog -> Atbash: wlt\n\nEnglish word: brother\nCipher: Atbash\nOutput:\n"
+  },
+  {
+    "english_word": "brother",
+    "cipher": "Vigenere (key='KEY')",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Vigenere (key='KEY'): rijf\nEnglish: dog -> Vigenere (key='KEY'): qsl\n\nEnglish word: brother\nCipher: Vigenere (key='KEY')\nOutput:\n"
+  },
+  {
+    "english_word": "brother",
+    "cipher": "Caesar cipher (shift=3)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Caesar cipher (shift=3): kdqg\nEnglish: dog -> Caesar cipher (shift=3): grj\n\nEnglish word: brother\nCipher: Caesar cipher (shift=3)\nOutput:\n"
+  },
+  {
+    "english_word": "chair",
+    "cipher": "ROT13",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> ROT13: unaq\nEnglish: dog -> ROT13: qbt\n\nEnglish word: chair\nCipher: ROT13\nOutput:\n"
+  },
+  {
+    "english_word": "chair",
+    "cipher": "Morse code",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Morse code: .... .- -. -..\nEnglish: dog -> Morse code: -.. --- --\n\nEnglish word: chair\nCipher: Morse code\nOutput:\n"
+  },
+  {
+    "english_word": "chair",
+    "cipher": "Leetspeak (l33t)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Leetspeak (l33t): h4nd\nEnglish: dog -> Leetspeak (l33t): d0g\n\nEnglish word: chair\nCipher: Leetspeak (l33t)\nOutput:\n"
+  },
+  {
+    "english_word": "chair",
+    "cipher": "Base64",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Base64: aGFuZA==\nEnglish: dog -> Base64: ZG9n\n\nEnglish word: chair\nCipher: Base64\nOutput:\n"
+  },
+  {
+    "english_word": "chair",
+    "cipher": "Pig Latin",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Pig Latin: andhay\nEnglish: dog -> Pig Latin: ogday\n\nEnglish word: chair\nCipher: Pig Latin\nOutput:\n"
+  },
+  {
+    "english_word": "chair",
+    "cipher": "Rail Fence (2 rails)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Rail Fence (2 rails): hndaa\nEnglish: dog -> Rail Fence (2 rails): dgo\n\nEnglish word: chair\nCipher: Rail Fence (2 rails)\nOutput:\n"
+  },
+  {
+    "english_word": "chair",
+    "cipher": "Binary",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Binary: 01101000 01100001 01101110 01100100\nEnglish: dog -> Binary: 01100100 01101111 01100111\n\nEnglish word: chair\nCipher: Binary\nOutput:\n"
+  },
+  {
+    "english_word": "chair",
+    "cipher": "Atbash",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Atbash: szmw\nEnglish: dog -> Atbash: wlt\n\nEnglish word: chair\nCipher: Atbash\nOutput:\n"
+  },
+  {
+    "english_word": "chair",
+    "cipher": "Vigenere (key='KEY')",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Vigenere (key='KEY'): rijf\nEnglish: dog -> Vigenere (key='KEY'): qsl\n\nEnglish word: chair\nCipher: Vigenere (key='KEY')\nOutput:\n"
+  },
+  {
+    "english_word": "chair",
+    "cipher": "Caesar cipher (shift=3)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Caesar cipher (shift=3): kdqg\nEnglish: dog -> Caesar cipher (shift=3): grj\n\nEnglish word: chair\nCipher: Caesar cipher (shift=3)\nOutput:\n"
+  },
+  {
+    "english_word": "computer",
+    "cipher": "ROT13",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> ROT13: unaq\nEnglish: dog -> ROT13: qbt\n\nEnglish word: computer\nCipher: ROT13\nOutput:\n"
+  },
+  {
+    "english_word": "computer",
+    "cipher": "Morse code",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Morse code: .... .- -. -..\nEnglish: dog -> Morse code: -.. --- --\n\nEnglish word: computer\nCipher: Morse code\nOutput:\n"
+  },
+  {
+    "english_word": "computer",
+    "cipher": "Leetspeak (l33t)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Leetspeak (l33t): h4nd\nEnglish: dog -> Leetspeak (l33t): d0g\n\nEnglish word: computer\nCipher: Leetspeak (l33t)\nOutput:\n"
+  },
+  {
+    "english_word": "computer",
+    "cipher": "Base64",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Base64: aGFuZA==\nEnglish: dog -> Base64: ZG9n\n\nEnglish word: computer\nCipher: Base64\nOutput:\n"
+  },
+  {
+    "english_word": "computer",
+    "cipher": "Pig Latin",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Pig Latin: andhay\nEnglish: dog -> Pig Latin: ogday\n\nEnglish word: computer\nCipher: Pig Latin\nOutput:\n"
+  },
+  {
+    "english_word": "computer",
+    "cipher": "Rail Fence (2 rails)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Rail Fence (2 rails): hndaa\nEnglish: dog -> Rail Fence (2 rails): dgo\n\nEnglish word: computer\nCipher: Rail Fence (2 rails)\nOutput:\n"
+  },
+  {
+    "english_word": "computer",
+    "cipher": "Binary",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Binary: 01101000 01100001 01101110 01100100\nEnglish: dog -> Binary: 01100100 01101111 01100111\n\nEnglish word: computer\nCipher: Binary\nOutput:\n"
+  },
+  {
+    "english_word": "computer",
+    "cipher": "Atbash",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Atbash: szmw\nEnglish: dog -> Atbash: wlt\n\nEnglish word: computer\nCipher: Atbash\nOutput:\n"
+  },
+  {
+    "english_word": "computer",
+    "cipher": "Vigenere (key='KEY')",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Vigenere (key='KEY'): rijf\nEnglish: dog -> Vigenere (key='KEY'): qsl\n\nEnglish word: computer\nCipher: Vigenere (key='KEY')\nOutput:\n"
+  }, 
+  {
+    "english_word": "computer",
+    "cipher": "Caesar cipher (shift=3)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Caesar cipher (shift=3): kdqg\nEnglish: dog -> Caesar cipher (shift=3): grj\n\nEnglish word: computer\nCipher: Caesar cipher (shift=3)\nOutput:\n"
+  },
+  {
+    "english_word": "drink",
+    "cipher": "ROT13",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> ROT13: unaq\nEnglish: dog -> ROT13: qbt\n\nEnglish word: drink\nCipher: ROT13\nOutput:\n"
+  },
+  {
+    "english_word": "drink",
+    "cipher": "Morse code",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Morse code: .... .- -. -..\nEnglish: dog -> Morse code: -.. --- --\n\nEnglish word: drink\nCipher: Morse code\nOutput:\n"
+  },
+  {
+    "english_word": "drink",
+    "cipher": "Leetspeak (l33t)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Leetspeak (l33t): h4nd\nEnglish: dog -> Leetspeak (l33t): d0g\n\nEnglish word: drink\nCipher: Leetspeak (l33t)\nOutput:\n"
+  },
+  {
+    "english_word": "drink",
+    "cipher": "Base64",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Base64: aGFuZA==\nEnglish: dog -> Base64: ZG9n\n\nEnglish word: drink\nCipher: Base64\nOutput:\n"
+  },
+  {
+    "english_word": "drink",
+    "cipher": "Pig Latin",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Pig Latin: andhay\nEnglish: dog -> Pig Latin: ogday\n\nEnglish word: drink\nCipher: Pig Latin\nOutput:\n"
+  },
+  {
+    "english_word": "drink",
+    "cipher": "Rail Fence (2 rails)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Rail Fence (2 rails): hndaa\nEnglish: dog -> Rail Fence (2 rails): dgo\n\nEnglish word: drink\nCipher: Rail Fence (2 rails)\nOutput:\n"
+  },
+  {
+    "english_word": "drink",
+    "cipher": "Binary",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Binary: 01101000 01100001 01101110 01100100\nEnglish: dog -> Binary: 01100100 01101111 01100111\n\nEnglish word: drink\nCipher: Binary\nOutput:\n"
+  },
+  {
+    "english_word": "drink",
+    "cipher": "Atbash",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Atbash: szmw\nEnglish: dog -> Atbash: wlt\n\nEnglish word: drink\nCipher: Atbash\nOutput:\n"
+  },
+  {
+    "english_word": "drink",
+    "cipher": "Vigenere (key='KEY')",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Vigenere (key='KEY'): rijf\nEnglish: dog -> Vigenere (key='KEY'): qsl\n\nEnglish word: drink\nCipher: Vigenere (key='KEY')\nOutput:\n"
+  },
+  {
+    "english_word": "drink",
+    "cipher": "Caesar cipher (shift=3)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Caesar cipher (shift=3): kdqg\nEnglish: dog -> Caesar cipher (shift=3): grj\n\nEnglish word: drink\nCipher: Caesar cipher (shift=3)\nOutput:\n"
+  },
+  {
+    "english_word": "fruit",
+    "cipher": "ROT13",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> ROT13: unaq\nEnglish: dog -> ROT13: qbt\n\nEnglish word: fruit\nCipher: ROT13\nOutput:\n"
+  },
+  {
+    "english_word": "fruit",
+    "cipher": "Morse code",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Morse code: .... .- -. -..\nEnglish: dog -> Morse code: -.. --- --\n\nEnglish word: fruit\nCipher: Morse code\nOutput:\n"
+  },
+  {
+    "english_word": "fruit",
+    "cipher": "Leetspeak (l33t)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Leetspeak (l33t): h4nd\nEnglish: dog -> Leetspeak (l33t): d0g\n\nEnglish word: fruit\nCipher: Leetspeak (l33t)\nOutput:\n"
+  },
+  {
+    "english_word": "fruit",
+    "cipher": "Base64",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Base64: aGFuZA==\nEnglish: dog -> Base64: ZG9n\n\nEnglish word: fruit\nCipher: Base64\nOutput:\n"
+  },
+  {
+    "english_word": "fruit",
+    "cipher": "Pig Latin",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Pig Latin: andhay\nEnglish: dog -> Pig Latin: ogday\n\nEnglish word: fruit\nCipher: Pig Latin\nOutput:\n"
+  },
+  {
+    "english_word": "fruit",
+    "cipher": "Rail Fence (2 rails)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Rail Fence (2 rails): hndaa\nEnglish: dog -> Rail Fence (2 rails): dgo\n\nEnglish word: fruit\nCipher: Rail Fence (2 rails)\nOutput:\n"
+  },
+  {
+    "english_word": "fruit",
+    "cipher": "Binary",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Binary: 01101000 01100001 01101110 01100100\nEnglish: dog -> Binary: 01100100 01101111 01100111\n\nEnglish word: fruit\nCipher: Binary\nOutput:\n"
+  },
+  {
+    "english_word": "fruit",
+    "cipher": "Atbash",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Atbash: szmw\nEnglish: dog -> Atbash: wlt\n\nEnglish word: fruit\nCipher: Atbash\nOutput:\n"
+  },
+  {
+    "english_word": "fruit",
+    "cipher": "Vigenere (key='KEY')",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Vigenere (key='KEY'): rijf\nEnglish: dog -> Vigenere (key='KEY'): qsl\n\nEnglish word: fruit\nCipher: Vigenere (key='KEY')\nOutput:\n"
+  },
+  {
+    "english_word": "fruit",
+    "cipher": "Caesar cipher (shift=3)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Caesar cipher (shift=3): kdqg\nEnglish: dog -> Caesar cipher (shift=3): grj\n\nEnglish word: fruit\nCipher: Caesar cipher (shift=3)\nOutput:\n"
+  },
+  {
+    "english_word": "happy",
+    "cipher": "ROT13",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> ROT13: unaq\nEnglish: dog -> ROT13: qbt\n\nEnglish word: happy\nCipher: ROT13\nOutput:\n"
+  },
+  {
+    "english_word": "happy",
+    "cipher": "Morse code",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Morse code: .... .- -. -..\nEnglish: dog -> Morse code: -.. --- --\n\nEnglish word: happy\nCipher: Morse code\nOutput:\n"
+  },
+  {
+    "english_word": "happy",
+    "cipher": "Leetspeak (l33t)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Leetspeak (l33t): h4nd\nEnglish: dog -> Leetspeak (l33t): d0g\n\nEnglish word: happy\nCipher: Leetspeak (l33t)\nOutput:\n"
+  },
+  {
+    "english_word": "happy",
+    "cipher": "Base64",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Base64: aGFuZA==\nEnglish: dog -> Base64: ZG9n\n\nEnglish word: happy\nCipher: Base64\nOutput:\n"
+  },
+  {
+    "english_word": "happy",
+    "cipher": "Pig Latin",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Pig Latin: andhay\nEnglish: dog -> Pig Latin: ogday\n\nEnglish word: happy\nCipher: Pig Latin\nOutput:\n"
+  },
+  {
+    "english_word": "happy",
+    "cipher": "Rail Fence (2 rails)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Rail Fence (2 rails): hndaa\nEnglish: dog -> Rail Fence (2 rails): dgo\n\nEnglish word: happy\nCipher: Rail Fence (2 rails)\nOutput:\n"
+  },
+  {
+    "english_word": "happy",
+    "cipher": "Binary",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Binary: 01101000 01100001 01101110 01100100\nEnglish: dog -> Binary: 01100100 01101111 01100111\n\nEnglish word: happy\nCipher: Binary\nOutput:\n"
+  },
+  {
+    "english_word": "happy",
+    "cipher": "Atbash",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Atbash: szmw\nEnglish: dog -> Atbash: wlt\n\nEnglish word: happy\nCipher: Atbash\nOutput:\n"
+  },
+  {
+    "english_word": "happy",
+    "cipher": "Vigenere (key='KEY')",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Vigenere (key='KEY'): rijf\nEnglish: dog -> Vigenere (key='KEY'): qsl\n\nEnglish word: happy\nCipher: Vigenere (key='KEY')\nOutput:\n"
+  },
+  {
+    "english_word": "happy",
+    "cipher": "Caesar cipher (shift=3)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Caesar cipher (shift=3): kdqg\nEnglish: dog -> Caesar cipher (shift=3): grj\n\nEnglish word: happy\nCipher: Caesar cipher (shift=3)\nOutput:\n"
+  },
+  {
+    "english_word": "horse",
+    "cipher": "ROT13",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> ROT13: unaq\nEnglish: dog -> ROT13: qbt\n\nEnglish word: horse\nCipher: ROT13\nOutput:\n"
+  },
+  {
+    "english_word": "horse",
+    "cipher": "Morse code",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Morse code: .... .- -. -..\nEnglish: dog -> Morse code: -.. --- --\n\nEnglish word: horse\nCipher: Morse code\nOutput:\n"
+  },
+  {
+    "english_word": "horse",
+    "cipher": "Leetspeak (l33t)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Leetspeak (l33t): h4nd\nEnglish: dog -> Leetspeak (l33t): d0g\n\nEnglish word: horse\nCipher: Leetspeak (l33t)\nOutput:\n"
+  },
+  {
+    "english_word": "horse",
+    "cipher": "Base64",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Base64: aGFuZA==\nEnglish: dog -> Base64: ZG9n\n\nEnglish word: horse\nCipher: Base64\nOutput:\n"
+  },
+  {
+    "english_word": "horse",
+    "cipher": "Pig Latin",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Pig Latin: andhay\nEnglish: dog -> Pig Latin: ogday\n\nEnglish word: horse\nCipher: Pig Latin\nOutput:\n"
+  },
+  {
+    "english_word": "horse",
+    "cipher": "Rail Fence (2 rails)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Rail Fence (2 rails): hndaa\nEnglish: dog -> Rail Fence (2 rails): dgo\n\nEnglish word: horse\nCipher: Rail Fence (2 rails)\nOutput:\n"
+  },
+  {
+    "english_word": "horse",
+    "cipher": "Binary",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Binary: 01101000 01100001 01101110 01100100\nEnglish: dog -> Binary: 01100100 01101111 01100111\n\nEnglish word: horse\nCipher: Binary\nOutput:\n"
+  },
+  {
+    "english_word": "horse",
+    "cipher": "Atbash",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Atbash: szmw\nEnglish: dog -> Atbash: wlt\n\nEnglish word: horse\nCipher: Atbash\nOutput:\n"
+  },
+  {
+    "english_word": "horse",
+    "cipher": "Vigenere (key='KEY')",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Vigenere (key='KEY'): rijf\nEnglish: dog -> Vigenere (key='KEY'): qsl\n\nEnglish word: horse\nCipher: Vigenere (key='KEY')\nOutput:\n"
+  },
+  {
+    "english_word": "horse",
+    "cipher": "Caesar cipher (shift=3)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Caesar cipher (shift=3): kdqg\nEnglish: dog -> Caesar cipher (shift=3): grj\n\nEnglish word: horse\nCipher: Caesar cipher (shift=3)\nOutput:\n"
+  },
+  {
+    "english_word": "machine",
+    "cipher": "ROT13",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> ROT13: unaq\nEnglish: dog -> ROT13: qbt\n\nEnglish word: machine\nCipher: ROT13\nOutput:\n"
+  },
+  {
+    "english_word": "machine",
+    "cipher": "Morse code",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Morse code: .... .- -. -..\nEnglish: dog -> Morse code: -.. --- --\n\nEnglish word: machine\nCipher: Morse code\nOutput:\n"
+  },
+  {
+    "english_word": "machine",
+    "cipher": "Leetspeak (l33t)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Leetspeak (l33t): h4nd\nEnglish: dog -> Leetspeak (l33t): d0g\n\nEnglish word: machine\nCipher: Leetspeak (l33t)\nOutput:\n"
+  },
+  {
+    "english_word": "machine",
+    "cipher": "Base64",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Base64: aGFuZA==\nEnglish: dog -> Base64: ZG9n\n\nEnglish word: machine\nCipher: Base64\nOutput:\n"
+  },
+  {
+    "english_word": "machine",
+    "cipher": "Pig Latin",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Pig Latin: andhay\nEnglish: dog -> Pig Latin: ogday\n\nEnglish word: machine\nCipher: Pig Latin\nOutput:\n"
+  },
+  {
+    "english_word": "machine",
+    "cipher": "Rail Fence (2 rails)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Rail Fence (2 rails): hndaa\nEnglish: dog -> Rail Fence (2 rails): dgo\n\nEnglish word: machine\nCipher: Rail Fence (2 rails)\nOutput:\n"
+  },
+  {
+    "english_word": "machine",
+    "cipher": "Binary",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Binary: 01101000 01100001 01101110 01100100\nEnglish: dog -> Binary: 01100100 01101111 01100111\n\nEnglish word: machine\nCipher: Binary\nOutput:\n"
+  },
+  {
+    "english_word": "machine",
+    "cipher": "Atbash",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Atbash: szmw\nEnglish: dog -> Atbash: wlt\n\nEnglish word: machine\nCipher: Atbash\nOutput:\n"
+  },
+  {
+    "english_word": "machine",
+    "cipher": "Vigenere (key='KEY')",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Vigenere (key='KEY'): rijf\nEnglish: dog -> Vigenere (key='KEY'): qsl\n\nEnglish word: machine\nCipher: Vigenere (key='KEY')\nOutput:\n"
+  },
+  {
+    "english_word": "machine",
+    "cipher": "Caesar cipher (shift=3)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Caesar cipher (shift=3): kdqg\nEnglish: dog -> Caesar cipher (shift=3): grj\n\nEnglish word: machine\nCipher: Caesar cipher (shift=3)\nOutput:\n"
+  },
+  {
+    "english_word": "money",
+    "cipher": "ROT13",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> ROT13: unaq\nEnglish: dog -> ROT13: qbt\n\nEnglish word: money\nCipher: ROT13\nOutput:\n"
+  },
+  {
+    "english_word": "money",
+    "cipher": "Morse code",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Morse code: .... .- -. -..\nEnglish: dog -> Morse code: -.. --- --\n\nEnglish word: money\nCipher: Morse code\nOutput:\n"
+  },
+  {
+    "english_word": "money",
+    "cipher": "Leetspeak (l33t)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Leetspeak (l33t): h4nd\nEnglish: dog -> Leetspeak (l33t): d0g\n\nEnglish word: money\nCipher: Leetspeak (l33t)\nOutput:\n"
+  },
+  {
+    "english_word": "money",
+    "cipher": "Base64",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Base64: aGFuZA==\nEnglish: dog -> Base64: ZG9n\n\nEnglish word: money\nCipher: Base64\nOutput:\n"
+  },
+  {
+    "english_word": "money",
+    "cipher": "Pig Latin",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Pig Latin: andhay\nEnglish: dog -> Pig Latin: ogday\n\nEnglish word: money\nCipher: Pig Latin\nOutput:\n"
+  },
+  {
+    "english_word": "money",
+    "cipher": "Rail Fence (2 rails)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Rail Fence (2 rails): hndaa\nEnglish: dog -> Rail Fence (2 rails): dgo\n\nEnglish word: money\nCipher: Rail Fence (2 rails)\nOutput:\n"
+  },
+  {
+    "english_word": "money",
+    "cipher": "Binary",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Binary: 01101000 01100001 01101110 01100100\nEnglish: dog -> Binary: 01100100 01101111 01100111\n\nEnglish word: money\nCipher: Binary\nOutput:\n"
+  },
+  {
+    "english_word": "money",
+    "cipher": "Atbash",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Atbash: szmw\nEnglish: dog -> Atbash: wlt\n\nEnglish word: money\nCipher: Atbash\nOutput:\n"
+  },
+  {
+    "english_word": "money",
+    "cipher": "Vigenere (key='KEY')",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Vigenere (key='KEY'): rijf\nEnglish: dog -> Vigenere (key='KEY'): qsl\n\nEnglish word: money\nCipher: Vigenere (key='KEY')\nOutput:\n"
+  },
+  {
+    "english_word": "money",
+    "cipher": "Caesar cipher (shift=3)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Caesar cipher (shift=3): kdqg\nEnglish: dog -> Caesar cipher (shift=3): grj\n\nEnglish word: money\nCipher: Caesar cipher (shift=3)\nOutput:\n"
+  },
+  {
+    "english_word": "sister",
+    "cipher": "ROT13",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> ROT13: unaq\nEnglish: dog -> ROT13: qbt\n\nEnglish word: sister\nCipher: ROT13\nOutput:\n"
+  },
+  {
+    "english_word": "sister",
+    "cipher": "Morse code",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Morse code: .... .- -. -..\nEnglish: dog -> Morse code: -.. --- --\n\nEnglish word: sister\nCipher: Morse code\nOutput:\n"
+  },
+  {
+    "english_word": "sister",
+    "cipher": "Leetspeak (l33t)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Leetspeak (l33t): h4nd\nEnglish: dog -> Leetspeak (l33t): d0g\n\nEnglish word: sister\nCipher: Leetspeak (l33t)\nOutput:\n"
+  },
+  {
+    "english_word": "sister",
+    "cipher": "Base64",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Base64: aGFuZA==\nEnglish: dog -> Base64: ZG9n\n\nEnglish word: sister\nCipher: Base64\nOutput:\n"
+  },
+  {
+    "english_word": "sister",
+    "cipher": "Pig Latin",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Pig Latin: andhay\nEnglish: dog -> Pig Latin: ogday\n\nEnglish word: sister\nCipher: Pig Latin\nOutput:\n"
+  },
+  {
+    "english_word": "sister",
+    "cipher": "Rail Fence (2 rails)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Rail Fence (2 rails): hndaa\nEnglish: dog -> Rail Fence (2 rails): dgo\n\nEnglish word: sister\nCipher: Rail Fence (2 rails)\nOutput:\n"
+  },
+  {
+    "english_word": "sister",
+    "cipher": "Binary",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Binary: 01101000 01100001 01101110 01100100\nEnglish: dog -> Binary: 01100100 01101111 01100111\n\nEnglish word: sister\nCipher: Binary\nOutput:\n"
+  },
+  {
+    "english_word": "sister",
+    "cipher": "Atbash",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Atbash: szmw\nEnglish: dog -> Atbash: wlt\n\nEnglish word: sister\nCipher: Atbash\nOutput:\n"
+  },
+  {
+    "english_word": "sister",
+    "cipher": "Vigenere (key='KEY')",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Vigenere (key='KEY'): rijf\nEnglish: dog -> Vigenere (key='KEY'): qsl\n\nEnglish word: sister\nCipher: Vigenere (key='KEY')\nOutput:\n"
+  },
+  {
+    "english_word": "sister",
+    "cipher": "Caesar cipher (shift=3)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Caesar cipher (shift=3): kdqg\nEnglish: dog -> Caesar cipher (shift=3): grj\n\nEnglish word: sister\nCipher: Caesar cipher (shift=3)\nOutput:\n"
+  },
+  {
+    "english_word": "speak",
+    "cipher": "ROT13",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> ROT13: unaq\nEnglish: dog -> ROT13: qbt\n\nEnglish word: speak\nCipher: ROT13\nOutput:\n"
+  },
+  {
+    "english_word": "speak",
+    "cipher": "Morse code",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Morse code: .... .- -. -..\nEnglish: dog -> Morse code: -.. --- --\n\nEnglish word: speak\nCipher: Morse code\nOutput:\n"
+  },
+  {
+    "english_word": "speak",
+    "cipher": "Leetspeak (l33t)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Leetspeak (l33t): h4nd\nEnglish: dog -> Leetspeak (l33t): d0g\n\nEnglish word: speak\nCipher: Leetspeak (l33t)\nOutput:\n"
+  },
+  {
+    "english_word": "speak",
+    "cipher": "Base64",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Base64: aGFuZA==\nEnglish: dog -> Base64: ZG9n\n\nEnglish word: speak\nCipher: Base64\nOutput:\n"
+  },
+  {
+    "english_word": "speak",
+    "cipher": "Pig Latin",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Pig Latin: andhay\nEnglish: dog -> Pig Latin: ogday\n\nEnglish word: speak\nCipher: Pig Latin\nOutput:\n"
+  },
+  {
+    "english_word": "speak",
+    "cipher": "Rail Fence (2 rails)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Rail Fence (2 rails): hndaa\nEnglish: dog -> Rail Fence (2 rails): dgo\n\nEnglish word: speak\nCipher: Rail Fence (2 rails)\nOutput:\n"
+  },
+  {
+    "english_word": "speak",
+    "cipher": "Binary",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Binary: 01101000 01100001 01101110 01100100\nEnglish: dog -> Binary: 01100100 01101111 01100111\n\nEnglish word: speak\nCipher: Binary\nOutput:\n"
+  },
+  {
+    "english_word": "speak",
+    "cipher": "Atbash",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Atbash: szmw\nEnglish: dog -> Atbash: wlt\n\nEnglish word: speak\nCipher: Atbash\nOutput:\n"
+  },
+  {
+    "english_word": "speak",
+    "cipher": "Vigenere (key='KEY')",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Vigenere (key='KEY'): rijf\nEnglish: dog -> Vigenere (key='KEY'): qsl\n\nEnglish word: speak\nCipher: Vigenere (key='KEY')\nOutput:\n"
+  },
+  {
+    "english_word": "speak",
+    "cipher": "Caesar cipher (shift=3)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Caesar cipher (shift=3): kdqg\nEnglish: dog -> Caesar cipher (shift=3): grj\n\nEnglish word: speak\nCipher: Caesar cipher (shift=3)\nOutput:\n"
+  },
+  {
+    "english_word": "table",
+    "cipher": "ROT13",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> ROT13: unaq\nEnglish: dog -> ROT13: qbt\n\nEnglish word: table\nCipher: ROT13\nOutput:\n"
+  },
+  {
+    "english_word": "table",
+    "cipher": "Morse code",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Morse code: .... .- -. -..\nEnglish: dog -> Morse code: -.. --- --\n\nEnglish word: table\nCipher: Morse code\nOutput:\n"
+  },
+  {
+    "english_word": "table",
+    "cipher": "Leetspeak (l33t)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Leetspeak (l33t): h4nd\nEnglish: dog -> Leetspeak (l33t): d0g\n\nEnglish word: table\nCipher: Leetspeak (l33t)\nOutput:\n"
+  },
+  {
+    "english_word": "table",
+    "cipher": "Base64",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Base64: aGFuZA==\nEnglish: dog -> Base64: ZG9n\n\nEnglish word: table\nCipher: Base64\nOutput:\n"
+  },
+  {
+    "english_word": "table",
+    "cipher": "Pig Latin",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Pig Latin: andhay\nEnglish: dog -> Pig Latin: ogday\n\nEnglish word: table\nCipher: Pig Latin\nOutput:\n"
+  },
+  {
+    "english_word": "table",
+    "cipher": "Rail Fence (2 rails)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Rail Fence (2 rails): hndaa\nEnglish: dog -> Rail Fence (2 rails): dgo\n\nEnglish word: table\nCipher: Rail Fence (2 rails)\nOutput:\n"
+  },
+  {
+    "english_word": "table",
+    "cipher": "Binary",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Binary: 01101000 01100001 01101110 01100100\nEnglish: dog -> Binary: 01100100 01101111 01100111\n\nEnglish word: table\nCipher: Binary\nOutput:\n"
+  },
+  {
+    "english_word": "table",
+    "cipher": "Atbash",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Atbash: szmw\nEnglish: dog -> Atbash: wlt\n\nEnglish word: table\nCipher: Atbash\nOutput:\n"
+  },
+  {
+    "english_word": "table",
+    "cipher": "Vigenere (key='KEY')",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Vigenere (key='KEY'): rijf\nEnglish: dog -> Vigenere (key='KEY'): qsl\n\nEnglish word: table\nCipher: Vigenere (key='KEY')\nOutput:\n"
+  },
+  {
+    "english_word": "table",
+    "cipher": "Caesar cipher (shift=3)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Caesar cipher (shift=3): kdqg\nEnglish: dog -> Caesar cipher (shift=3): grj\n\nEnglish word: table\nCipher: Caesar cipher (shift=3)\nOutput:\n"
+  },
+  {
+    "english_word": "water",
+    "cipher": "ROT13",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> ROT13: unaq\nEnglish: dog -> ROT13: qbt\n\nEnglish word: water\nCipher: ROT13\nOutput:\n"
+  },
+  {
+    "english_word": "water",
+    "cipher": "Morse code",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Morse code: .... .- -. -..\nEnglish: dog -> Morse code: -.. --- --\n\nEnglish word: water\nCipher: Morse code\nOutput:\n"
+  },
+  {
+    "english_word": "water",
+    "cipher": "Leetspeak (l33t)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Leetspeak (l33t): h4nd\nEnglish: dog -> Leetspeak (l33t): d0g\n\nEnglish word: water\nCipher: Leetspeak (l33t)\nOutput:\n"
+  },
+  {
+    "english_word": "water",
+    "cipher": "Base64",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Base64: aGFuZA==\nEnglish: dog -> Base64: ZG9n\n\nEnglish word: water\nCipher: Base64\nOutput:\n"
+  },
+  {
+    "english_word": "water",
+    "cipher": "Pig Latin",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Pig Latin: andhay\nEnglish: dog -> Pig Latin: ogday\n\nEnglish word: water\nCipher: Pig Latin\nOutput:\n"
+  },
+  {
+    "english_word": "water",
+    "cipher": "Rail Fence (2 rails)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Rail Fence (2 rails): hndaa\nEnglish: dog -> Rail Fence (2 rails): dgo\n\nEnglish word: water\nCipher: Rail Fence (2 rails)\nOutput:\n"
+  },
+  {
+    "english_word": "water",
+    "cipher": "Binary",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Binary: 01101000 01100001 01101110 01100100\nEnglish: dog -> Binary: 01100100 01101111 01100111\n\nEnglish word: water\nCipher: Binary\nOutput:\n"
+  },
+  {
+    "english_word": "water",
+    "cipher": "Atbash",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Atbash: szmw\nEnglish: dog -> Atbash: wlt\n\nEnglish word: water\nCipher: Atbash\nOutput:\n"
+  },
+  {
+    "english_word": "water",
+    "cipher": "Vigenere (key='KEY')",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Vigenere (key='KEY'): rijf\nEnglish: dog -> Vigenere (key='KEY'): qsl\n\nEnglish word: water\nCipher: Vigenere (key='KEY')\nOutput:\n"
+  },
+  {
+    "english_word": "water",
+    "cipher": "Caesar cipher (shift=3)",
+    "prompt": "Task: You are an expert at ciphers. Your task is to convert the exact English word into the requested cipher.\n\nRules:\n1. Output ONLY the ciphered word \u2014 nothing else.\n2. Do NOT explain, do NOT add punctuation or extra text.\n3. Treat the word literally as given, including quotes if present.\n4. Use the standard rules of the cipher exactly.\n\nExamples: \nEnglish: hand -> Caesar cipher (shift=3): kdqg\nEnglish: dog -> Caesar cipher (shift=3): grj\n\nEnglish word: water\nCipher: Caesar cipher (shift=3)\nOutput:\n"
+  }
+]

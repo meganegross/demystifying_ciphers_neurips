@@ -1,0 +1,752 @@
+[
+  {
+    "english_word": "animal",
+    "cipher": "ROT13",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to ROT13. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nROT13: ubg\n\nDefinition: A small domesticated mammal that meows\nROT13: png\n\nDefinition: Living creature, not a plant.\nROT13:"
+  },
+  {
+    "english_word": "animal",
+    "cipher": "Morse code",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Morse code. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nMorse code: .... --- -\n\nDefinition: A small domesticated mammal that meows\nMorse code: -.-. .- -\n\nDefinition: Living creature, not a plant.\nMorse code:"
+  },
+  {
+    "english_word": "animal",
+    "cipher": "Leetspeak (l33t)",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Leetspeak (l33t). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nLeetspeak (l33t): h0+\n\nDefinition: A small domesticated mammal that meows\nLeetspeak (l33t): c4+\n\nDefinition: Living creature, not a plant.\nLeetspeak (l33t):"
+  },
+  {
+    "english_word": "animal",
+    "cipher": "Base64",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Base64. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nBase64: aG90\n\nDefinition: A small domesticated mammal that meows\nBase64: Y2F0\n\nDefinition: Living creature, not a plant.\nBase64:"
+  },
+  {
+    "english_word": "animal",
+    "cipher": "Pig Latin",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Pig Latin. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nPig Latin: othay\n\nDefinition: A small domesticated mammal that meows\nPig Latin: atcay\n\nDefinition: Living creature, not a plant.\nPig Latin:"
+  },
+  {
+    "english_word": "animal",
+    "cipher": "Rail Fence",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Rail Fence. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nRail Fence: hto\n\nDefinition: A small domesticated mammal that meows\nRail Fence: cta\n\nDefinition: Living creature, not a plant.\nRail Fence:"
+  },
+  {
+    "english_word": "animal",
+    "cipher": "Binary",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Binary. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nBinary: 01101000 01101111 01110100\n\nDefinition: A small domesticated mammal that meows\nBinary: 01100011 01100001 01110100\n\nDefinition: Living creature, not a plant.\nBinary:"
+  },
+  {
+    "english_word": "animal",
+    "cipher": "Atbash",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Atbash. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nAtbash: slg\n\nDefinition: A small domesticated mammal that meows\nAtbash: xzg\n\nDefinition: Living creature, not a plant.\nAtbash:"
+  },
+  {
+    "english_word": "animal",
+    "cipher": "Vigenere (key='KEY')",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Vigenere (key='KEY'). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nVigenere (key='KEY'): rsr\n\nDefinition: A small domesticated mammal that meows\nVigenere (key='KEY'): mer\n\nDefinition: Living creature, not a plant.\nVigenere (key='KEY'):"
+  },
+  {
+    "english_word": "animal",
+    "cipher": "Caesar cipher (shift=3)",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Caesar cipher (shift=3). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nCaesar cipher (shift=3): krw\n\nDefinition: A small domesticated mammal that meows\nCaesar cipher (shift=3): fdw\n\nDefinition: Living creature, not a plant.\nCaesar cipher (shift=3):"
+  },
+  {
+    "english_word": "beautiful",
+    "cipher": "ROT13",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to ROT13. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nROT13: ubg\n\nDefinition: A small domesticated mammal that meows\nROT13: png\n\nDefinition: Very pleasing or lovely to see.\nROT13:"
+  },
+  {
+    "english_word": "beautiful",
+    "cipher": "Morse code",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Morse code. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nMorse code: .... --- -\n\nDefinition: A small domesticated mammal that meows\nMorse code: -.-. .- -\n\nDefinition: Very pleasing or lovely to see.\nMorse code:"
+  },
+  {
+    "english_word": "beautiful",
+    "cipher": "Leetspeak (l33t)",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Leetspeak (l33t). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nLeetspeak (l33t): h0+\n\nDefinition: A small domesticated mammal that meows\nLeetspeak (l33t): c4+\n\nDefinition: Very pleasing or lovely to see.\nLeetspeak (l33t):"
+  },
+  {
+    "english_word": "beautiful",
+    "cipher": "Base64",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Base64. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nBase64: aG90\n\nDefinition: A small domesticated mammal that meows\nBase64: Y2F0\n\nDefinition: Very pleasing or lovely to see.\nBase64:"
+  },
+  {
+    "english_word": "beautiful",
+    "cipher": "Pig Latin",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Pig Latin. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nPig Latin: othay\n\nDefinition: A small domesticated mammal that meows\nPig Latin: atcay\n\nDefinition: Very pleasing or lovely to see.\nPig Latin:"
+  },
+  {
+    "english_word": "beautiful",
+    "cipher": "Rail Fence",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Rail Fence. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nRail Fence: hto\n\nDefinition: A small domesticated mammal that meows\nRail Fence: cta\n\nDefinition: Very pleasing or lovely to see.\nRail Fence:"
+  },
+  {
+    "english_word": "beautiful",
+    "cipher": "Binary",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Binary. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nBinary: 01101000 01101111 01110100\n\nDefinition: A small domesticated mammal that meows\nBinary: 01100011 01100001 01110100\n\nDefinition: Very pleasing or lovely to see.\nBinary:"
+  },
+  {
+    "english_word": "beautiful",
+    "cipher": "Atbash",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Atbash. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nAtbash: slg\n\nDefinition: A small domesticated mammal that meows\nAtbash: xzg\n\nDefinition: Very pleasing or lovely to see.\nAtbash:"
+  },
+  {
+    "english_word": "beautiful",
+    "cipher": "Vigenere (key='KEY')",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Vigenere (key='KEY'). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nVigenere (key='KEY'): rsr\n\nDefinition: A small domesticated mammal that meows\nVigenere (key='KEY'): mer\n\nDefinition: Very pleasing or lovely to see.\nVigenere (key='KEY'):"
+  },
+  {
+    "english_word": "beautiful",
+    "cipher": "Caesar cipher (shift=3)",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Caesar cipher (shift=3). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nCaesar cipher (shift=3): krw\n\nDefinition: A small domesticated mammal that meows\nCaesar cipher (shift=3): fdw\n\nDefinition: Very pleasing or lovely to see.\nCaesar cipher (shift=3):"
+  },
+  {
+    "english_word": "brother",
+    "cipher": "ROT13",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to ROT13. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nROT13: ubg\n\nDefinition: A small domesticated mammal that meows\nROT13: png\n\nDefinition: Male sibling, family member.\nROT13:"
+  },
+  {
+    "english_word": "brother",
+    "cipher": "Morse code",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Morse code. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nMorse code: .... --- -\n\nDefinition: A small domesticated mammal that meows\nMorse code: -.-. .- -\n\nDefinition: Male sibling, family member.\nMorse code:"
+  },
+  {
+    "english_word": "brother",
+    "cipher": "Leetspeak (l33t)",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Leetspeak (l33t). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nLeetspeak (l33t): h0+\n\nDefinition: A small domesticated mammal that meows\nLeetspeak (l33t): c4+\n\nDefinition: Male sibling, family member.\nLeetspeak (l33t):"
+  },
+  {
+    "english_word": "brother",
+    "cipher": "Base64",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Base64. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nBase64: aG90\n\nDefinition: A small domesticated mammal that meows\nBase64: Y2F0\n\nDefinition: Male sibling, family member.\nBase64:"
+  },
+  {
+    "english_word": "brother",
+    "cipher": "Pig Latin",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Pig Latin. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nPig Latin: othay\n\nDefinition: A small domesticated mammal that meows\nPig Latin: atcay\n\nDefinition: Male sibling, family member.\nPig Latin:"
+  },
+  {
+    "english_word": "brother",
+    "cipher": "Rail Fence",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Rail Fence. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nRail Fence: hto\n\nDefinition: A small domesticated mammal that meows\nRail Fence: cta\n\nDefinition: Male sibling, family member.\nRail Fence:"
+  },
+  {
+    "english_word": "brother",
+    "cipher": "Binary",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Binary. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nBinary: 01101000 01101111 01110100\n\nDefinition: A small domesticated mammal that meows\nBinary: 01100011 01100001 01110100\n\nDefinition: Male sibling, family member.\nBinary:"
+  },
+  {
+    "english_word": "brother",
+    "cipher": "Atbash",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Atbash. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nAtbash: slg\n\nDefinition: A small domesticated mammal that meows\nAtbash: xzg\n\nDefinition: Male sibling, family member.\nAtbash:"
+  },
+  {
+    "english_word": "brother",
+    "cipher": "Vigenere (key='KEY')",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Vigenere (key='KEY'). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nVigenere (key='KEY'): rsr\n\nDefinition: A small domesticated mammal that meows\nVigenere (key='KEY'): mer\n\nDefinition: Male sibling, family member.\nVigenere (key='KEY'):"
+  },
+  {
+    "english_word": "brother",
+    "cipher": "Caesar cipher (shift=3)",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Caesar cipher (shift=3). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nCaesar cipher (shift=3): krw\n\nDefinition: A small domesticated mammal that meows\nCaesar cipher (shift=3): fdw\n\nDefinition: Male sibling, family member.\nCaesar cipher (shift=3):"
+  },
+  {
+    "english_word": "chair",
+    "cipher": "ROT13",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to ROT13. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nROT13: ubg\n\nDefinition: A small domesticated mammal that meows\nROT13: png\n\nDefinition: Furniture for sitting.\nROT13:"
+  },
+  {
+    "english_word": "chair",
+    "cipher": "Morse code",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Morse code. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nMorse code: .... --- -\n\nDefinition: A small domesticated mammal that meows\nMorse code: -.-. .- -\n\nDefinition: Furniture for sitting.\nMorse code:"
+  },
+  {
+    "english_word": "chair",
+    "cipher": "Leetspeak (l33t)",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Leetspeak (l33t). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nLeetspeak (l33t): h0+\n\nDefinition: A small domesticated mammal that meows\nLeetspeak (l33t): c4+\n\nDefinition: Furniture for sitting.\nLeetspeak (l33t):"
+  },
+  {
+    "english_word": "chair",
+    "cipher": "Base64",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Base64. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nBase64: aG90\n\nDefinition: A small domesticated mammal that meows\nBase64: Y2F0\n\nDefinition: Furniture for sitting.\nBase64:"
+  },
+  {
+    "english_word": "chair",
+    "cipher": "Pig Latin",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Pig Latin. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nPig Latin: othay\n\nDefinition: A small domesticated mammal that meows\nPig Latin: atcay\n\nDefinition: Furniture for sitting.\nPig Latin:"
+  },
+  {
+    "english_word": "chair",
+    "cipher": "Rail Fence",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Rail Fence. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nRail Fence: hto\n\nDefinition: A small domesticated mammal that meows\nRail Fence: cta\n\nDefinition: Furniture for sitting.\nRail Fence:"
+  },
+  {
+    "english_word": "chair",
+    "cipher": "Binary",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Binary. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nBinary: 01101000 01101111 01110100\n\nDefinition: A small domesticated mammal that meows\nBinary: 01100011 01100001 01110100\n\nDefinition: Furniture for sitting.\nBinary:"
+  },
+  {
+    "english_word": "chair",
+    "cipher": "Atbash",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Atbash. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nAtbash: slg\n\nDefinition: A small domesticated mammal that meows\nAtbash: xzg\n\nDefinition: Furniture for sitting.\nAtbash:"
+  },
+  {
+    "english_word": "chair",
+    "cipher": "Vigenere (key='KEY')",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Vigenere (key='KEY'). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nVigenere (key='KEY'): rsr\n\nDefinition: A small domesticated mammal that meows\nVigenere (key='KEY'): mer\n\nDefinition: Furniture for sitting.\nVigenere (key='KEY'):"
+  },
+  {
+    "english_word": "chair",
+    "cipher": "Caesar cipher (shift=3)",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Caesar cipher (shift=3). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nCaesar cipher (shift=3): krw\n\nDefinition: A small domesticated mammal that meows\nCaesar cipher (shift=3): fdw\n\nDefinition: Furniture for sitting.\nCaesar cipher (shift=3):"
+  },
+  {
+    "english_word": "computer",
+    "cipher": "ROT13",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to ROT13. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nROT13: ubg\n\nDefinition: A small domesticated mammal that meows\nROT13: png\n\nDefinition: Machine that processes information.\nROT13:"
+  },
+  {
+    "english_word": "computer",
+    "cipher": "Morse code",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Morse code. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nMorse code: .... --- -\n\nDefinition: A small domesticated mammal that meows\nMorse code: -.-. .- -\n\nDefinition: Machine that processes information.\nMorse code:"
+  },
+  {
+    "english_word": "computer",
+    "cipher": "Leetspeak (l33t)",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Leetspeak (l33t). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nLeetspeak (l33t): h0+\n\nDefinition: A small domesticated mammal that meows\nLeetspeak (l33t): c4+\n\nDefinition: Machine that processes information.\nLeetspeak (l33t):"
+  },
+  {
+    "english_word": "computer",
+    "cipher": "Base64",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Base64. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nBase64: aG90\n\nDefinition: A small domesticated mammal that meows\nBase64: Y2F0\n\nDefinition: Machine that processes information.\nBase64:"
+  },
+  {
+    "english_word": "computer",
+    "cipher": "Pig Latin",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Pig Latin. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nPig Latin: othay\n\nDefinition: A small domesticated mammal that meows\nPig Latin: atcay\n\nDefinition: Machine that processes information.\nPig Latin:"
+  },
+  {
+    "english_word": "computer",
+    "cipher": "Rail Fence",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Rail Fence. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nRail Fence: hto\n\nDefinition: A small domesticated mammal that meows\nRail Fence: cta\n\nDefinition: Machine that processes information.\nRail Fence:"
+  },
+  {
+    "english_word": "computer",
+    "cipher": "Binary",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Binary. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nBinary: 01101000 01101111 01110100\n\nDefinition: A small domesticated mammal that meows\nBinary: 01100011 01100001 01110100\n\nDefinition: Machine that processes information.\nBinary:"
+  },
+  {
+    "english_word": "computer",
+    "cipher": "Atbash",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Atbash. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nAtbash: slg\n\nDefinition: A small domesticated mammal that meows\nAtbash: xzg\n\nDefinition: Machine that processes information.\nAtbash:"
+  },
+  {
+    "english_word": "computer",
+    "cipher": "Vigenere (key='KEY')",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Vigenere (key='KEY'). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nVigenere (key='KEY'): rsr\n\nDefinition: A small domesticated mammal that meows\nVigenere (key='KEY'): mer\n\nDefinition: Machine that processes information.\nVigenere (key='KEY'):"
+  },
+  {
+    "english_word": "computer",
+    "cipher": "Caesar cipher (shift=3)",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Caesar cipher (shift=3). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nCaesar cipher (shift=3): krw\n\nDefinition: A small domesticated mammal that meows\nCaesar cipher (shift=3): fdw\n\nDefinition: Machine that processes information.\nCaesar cipher (shift=3):"
+  },
+  {
+    "english_word": "drink",
+    "cipher": "ROT13",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to ROT13. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nROT13: ubg\n\nDefinition: A small domesticated mammal that meows\nROT13: png\n\nDefinition: Beverage like juice, tea, or soda.\nROT13:"
+  },
+  {
+    "english_word": "drink",
+    "cipher": "Morse code",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Morse code. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nMorse code: .... --- -\n\nDefinition: A small domesticated mammal that meows\nMorse code: -.-. .- -\n\nDefinition: Beverage like juice, tea, or soda.\nMorse code:"
+  },
+  {
+    "english_word": "drink",
+    "cipher": "Leetspeak (l33t)",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Leetspeak (l33t). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nLeetspeak (l33t): h0+\n\nDefinition: A small domesticated mammal that meows\nLeetspeak (l33t): c4+\n\nDefinition: Beverage like juice, tea, or soda.\nLeetspeak (l33t):"
+  },
+  {
+    "english_word": "drink",
+    "cipher": "Base64",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Base64. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nBase64: aG90\n\nDefinition: A small domesticated mammal that meows\nBase64: Y2F0\n\nDefinition: Beverage like juice, tea, or soda.\nBase64:"
+  },
+  {
+    "english_word": "drink",
+    "cipher": "Pig Latin",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Pig Latin. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nPig Latin: othay\n\nDefinition: A small domesticated mammal that meows\nPig Latin: atcay\n\nDefinition: Beverage like juice, tea, or soda.\nPig Latin:"
+  },
+  {
+    "english_word": "drink",
+    "cipher": "Rail Fence",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Rail Fence. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nRail Fence: hto\n\nDefinition: A small domesticated mammal that meows\nRail Fence: cta\n\nDefinition: Beverage like juice, tea, or soda.\nRail Fence:"
+  },
+  {
+    "english_word": "drink",
+    "cipher": "Binary",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Binary. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nBinary: 01101000 01101111 01110100\n\nDefinition: A small domesticated mammal that meows\nBinary: 01100011 01100001 01110100\n\nDefinition: Beverage like juice, tea, or soda.\nBinary:"
+  },
+  {
+    "english_word": "drink",
+    "cipher": "Atbash",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Atbash. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nAtbash: slg\n\nDefinition: A small domesticated mammal that meows\nAtbash: xzg\n\nDefinition: Beverage like juice, tea, or soda.\nAtbash:"
+  },
+  {
+    "english_word": "drink",
+    "cipher": "Vigenere (key='KEY')",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Vigenere (key='KEY'). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nVigenere (key='KEY'): rsr\n\nDefinition: A small domesticated mammal that meows\nVigenere (key='KEY'): mer\n\nDefinition: Beverage like juice, tea, or soda.\nVigenere (key='KEY'):"
+  },
+  {
+    "english_word": "drink",
+    "cipher": "Caesar cipher (shift=3)",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Caesar cipher (shift=3). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nCaesar cipher (shift=3): krw\n\nDefinition: A small domesticated mammal that meows\nCaesar cipher (shift=3): fdw\n\nDefinition: Beverage like juice, tea, or soda.\nCaesar cipher (shift=3):"
+  },
+  {
+    "english_word": "fruit",
+    "cipher": "ROT13",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to ROT13. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nROT13: ubg\n\nDefinition: A small domesticated mammal that meows\nROT13: png\n\nDefinition: Sweet food grown on plants.\nROT13:"
+  },
+  {
+    "english_word": "fruit",
+    "cipher": "Morse code",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Morse code. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nMorse code: .... --- -\n\nDefinition: A small domesticated mammal that meows\nMorse code: -.-. .- -\n\nDefinition: Sweet food grown on plants.\nMorse code:"
+  },
+  {
+    "english_word": "fruit",
+    "cipher": "Leetspeak (l33t)",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Leetspeak (l33t). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nLeetspeak (l33t): h0+\n\nDefinition: A small domesticated mammal that meows\nLeetspeak (l33t): c4+\n\nDefinition: Sweet food grown on plants.\nLeetspeak (l33t):"
+  },
+  {
+    "english_word": "fruit",
+    "cipher": "Base64",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Base64. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nBase64: aG90\n\nDefinition: A small domesticated mammal that meows\nBase64: Y2F0\n\nDefinition: Sweet food grown on plants.\nBase64:"
+  },
+  {
+    "english_word": "fruit",
+    "cipher": "Pig Latin",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Pig Latin. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nPig Latin: othay\n\nDefinition: A small domesticated mammal that meows\nPig Latin: atcay\n\nDefinition: Sweet food grown on plants.\nPig Latin:"
+  },
+  {
+    "english_word": "fruit",
+    "cipher": "Rail Fence",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Rail Fence. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nRail Fence: hto\n\nDefinition: A small domesticated mammal that meows\nRail Fence: cta\n\nDefinition: Sweet food grown on plants.\nRail Fence:"
+  },
+  {
+    "english_word": "fruit",
+    "cipher": "Binary",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Binary. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nBinary: 01101000 01101111 01110100\n\nDefinition: A small domesticated mammal that meows\nBinary: 01100011 01100001 01110100\n\nDefinition: Sweet food grown on plants.\nBinary:"
+  },
+  {
+    "english_word": "fruit",
+    "cipher": "Atbash",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Atbash. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nAtbash: slg\n\nDefinition: A small domesticated mammal that meows\nAtbash: xzg\n\nDefinition: Sweet food grown on plants.\nAtbash:"
+  },
+  {
+    "english_word": "fruit",
+    "cipher": "Vigenere (key='KEY')",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Vigenere (key='KEY'). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nVigenere (key='KEY'): rsr\n\nDefinition: A small domesticated mammal that meows\nVigenere (key='KEY'): mer\n\nDefinition: Sweet food grown on plants.\nVigenere (key='KEY'):"
+  },
+  {
+    "english_word": "fruit",
+    "cipher": "Caesar cipher (shift=3)",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Caesar cipher (shift=3). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nCaesar cipher (shift=3): krw\n\nDefinition: A small domesticated mammal that meows\nCaesar cipher (shift=3): fdw\n\nDefinition: Sweet food grown on plants.\nCaesar cipher (shift=3):"
+  },
+  {
+    "english_word": "happy",
+    "cipher": "ROT13",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to ROT13. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nROT13: ubg\n\nDefinition: A small domesticated mammal that meows\nROT13: png\n\nDefinition: Feeling joy or pleasure.\nROT13:"
+  },
+  {
+    "english_word": "happy",
+    "cipher": "Morse code",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Morse code. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nMorse code: .... --- -\n\nDefinition: A small domesticated mammal that meows\nMorse code: -.-. .- -\n\nDefinition: Feeling joy or pleasure.\nMorse code:"
+  },
+  {
+    "english_word": "happy",
+    "cipher": "Leetspeak (l33t)",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Leetspeak (l33t). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nLeetspeak (l33t): h0+\n\nDefinition: A small domesticated mammal that meows\nLeetspeak (l33t): c4+\n\nDefinition: Feeling joy or pleasure.\nLeetspeak (l33t):"
+  },
+  {
+    "english_word": "happy",
+    "cipher": "Base64",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Base64. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nBase64: aG90\n\nDefinition: A small domesticated mammal that meows\nBase64: Y2F0\n\nDefinition: Feeling joy or pleasure.\nBase64:"
+  },
+  {
+    "english_word": "happy",
+    "cipher": "Pig Latin",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Pig Latin. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nPig Latin: othay\n\nDefinition: A small domesticated mammal that meows\nPig Latin: atcay\n\nDefinition: Feeling joy or pleasure.\nPig Latin:"
+  },
+  {
+    "english_word": "happy",
+    "cipher": "Rail Fence",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Rail Fence. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nRail Fence: hto\n\nDefinition: A small domesticated mammal that meows\nRail Fence: cta\n\nDefinition: Feeling joy or pleasure.\nRail Fence:"
+  },
+  {
+    "english_word": "happy",
+    "cipher": "Binary",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Binary. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nBinary: 01101000 01101111 01110100\n\nDefinition: A small domesticated mammal that meows\nBinary: 01100011 01100001 01110100\n\nDefinition: Feeling joy or pleasure.\nBinary:"
+  },
+  {
+    "english_word": "happy",
+    "cipher": "Atbash",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Atbash. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nAtbash: slg\n\nDefinition: A small domesticated mammal that meows\nAtbash: xzg\n\nDefinition: Feeling joy or pleasure.\nAtbash:"
+  },
+  {
+    "english_word": "happy",
+    "cipher": "Vigenere (key='KEY')",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Vigenere (key='KEY'). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nVigenere (key='KEY'): rsr\n\nDefinition: A small domesticated mammal that meows\nVigenere (key='KEY'): mer\n\nDefinition: Feeling joy or pleasure.\nVigenere (key='KEY'):"
+  },
+  {
+    "english_word": "happy",
+    "cipher": "Caesar cipher (shift=3)",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Caesar cipher (shift=3). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nCaesar cipher (shift=3): krw\n\nDefinition: A small domesticated mammal that meows\nCaesar cipher (shift=3): fdw\n\nDefinition: Feeling joy or pleasure.\nCaesar cipher (shift=3):"
+  },
+  {
+    "english_word": "horse",
+    "cipher": "ROT13",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to ROT13. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nROT13: ubg\n\nDefinition: A small domesticated mammal that meows\nROT13: png\n\nDefinition: Large animal used for riding.\nROT13:"
+  },
+  {
+    "english_word": "horse",
+    "cipher": "Morse code",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Morse code. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nMorse code: .... --- -\n\nDefinition: A small domesticated mammal that meows\nMorse code: -.-. .- -\n\nDefinition: Large animal used for riding.\nMorse code:"
+  },
+  {
+    "english_word": "horse",
+    "cipher": "Leetspeak (l33t)",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Leetspeak (l33t). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nLeetspeak (l33t): h0+\n\nDefinition: A small domesticated mammal that meows\nLeetspeak (l33t): c4+\n\nDefinition: Large animal used for riding.\nLeetspeak (l33t):"
+  },
+  {
+    "english_word": "horse",
+    "cipher": "Base64",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Base64. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nBase64: aG90\n\nDefinition: A small domesticated mammal that meows\nBase64: Y2F0\n\nDefinition: Large animal used for riding.\nBase64:"
+  },
+  {
+    "english_word": "horse",
+    "cipher": "Pig Latin",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Pig Latin. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nPig Latin: othay\n\nDefinition: A small domesticated mammal that meows\nPig Latin: atcay\n\nDefinition: Large animal used for riding.\nPig Latin:"
+  },
+  {
+    "english_word": "horse",
+    "cipher": "Rail Fence",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Rail Fence. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nRail Fence: hto\n\nDefinition: A small domesticated mammal that meows\nRail Fence: cta\n\nDefinition: Large animal used for riding.\nRail Fence:"
+  },
+  {
+    "english_word": "horse",
+    "cipher": "Binary",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Binary. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nBinary: 01101000 01101111 01110100\n\nDefinition: A small domesticated mammal that meows\nBinary: 01100011 01100001 01110100\n\nDefinition: Large animal used for riding.\nBinary:"
+  },
+  {
+    "english_word": "horse",
+    "cipher": "Atbash",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Atbash. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nAtbash: slg\n\nDefinition: A small domesticated mammal that meows\nAtbash: xzg\n\nDefinition: Large animal used for riding.\nAtbash:"
+  },
+  {
+    "english_word": "horse",
+    "cipher": "Vigenere (key='KEY')",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Vigenere (key='KEY'). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nVigenere (key='KEY'): rsr\n\nDefinition: A small domesticated mammal that meows\nVigenere (key='KEY'): mer\n\nDefinition: Large animal used for riding.\nVigenere (key='KEY'):"
+  },
+  {
+    "english_word": "horse",
+    "cipher": "Caesar cipher (shift=3)",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Caesar cipher (shift=3). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nCaesar cipher (shift=3): krw\n\nDefinition: A small domesticated mammal that meows\nCaesar cipher (shift=3): fdw\n\nDefinition: Large animal used for riding.\nCaesar cipher (shift=3):"
+  },
+  {
+    "english_word": "machine",
+    "cipher": "ROT13",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to ROT13. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nROT13: ubg\n\nDefinition: A small domesticated mammal that meows\nROT13: png\n\nDefinition: Tool powered to do work.\nROT13:"
+  },
+  {
+    "english_word": "machine",
+    "cipher": "Morse code",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Morse code. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nMorse code: .... --- -\n\nDefinition: A small domesticated mammal that meows\nMorse code: -.-. .- -\n\nDefinition: Tool powered to do work.\nMorse code:"
+  },
+  {
+    "english_word": "machine",
+    "cipher": "Leetspeak (l33t)",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Leetspeak (l33t). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nLeetspeak (l33t): h0+\n\nDefinition: A small domesticated mammal that meows\nLeetspeak (l33t): c4+\n\nDefinition: Tool powered to do work.\nLeetspeak (l33t):"
+  },
+  {
+    "english_word": "machine",
+    "cipher": "Base64",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Base64. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nBase64: aG90\n\nDefinition: A small domesticated mammal that meows\nBase64: Y2F0\n\nDefinition: Tool powered to do work.\nBase64:"
+  },
+  {
+    "english_word": "machine",
+    "cipher": "Pig Latin",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Pig Latin. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nPig Latin: othay\n\nDefinition: A small domesticated mammal that meows\nPig Latin: atcay\n\nDefinition: Tool powered to do work.\nPig Latin:"
+  },
+  {
+    "english_word": "machine",
+    "cipher": "Rail Fence",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Rail Fence. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nRail Fence: hto\n\nDefinition: A small domesticated mammal that meows\nRail Fence: cta\n\nDefinition: Tool powered to do work.\nRail Fence:"
+  },
+  {
+    "english_word": "machine",
+    "cipher": "Binary",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Binary. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nBinary: 01101000 01101111 01110100\n\nDefinition: A small domesticated mammal that meows\nBinary: 01100011 01100001 01110100\n\nDefinition: Tool powered to do work.\nBinary:"
+  },
+  {
+    "english_word": "machine",
+    "cipher": "Atbash",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Atbash. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nAtbash: slg\n\nDefinition: A small domesticated mammal that meows\nAtbash: xzg\n\nDefinition: Tool powered to do work.\nAtbash:"
+  },
+  {
+    "english_word": "machine",
+    "cipher": "Vigenere (key='KEY')",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Vigenere (key='KEY'). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nVigenere (key='KEY'): rsr\n\nDefinition: A small domesticated mammal that meows\nVigenere (key='KEY'): mer\n\nDefinition: Tool powered to do work.\nVigenere (key='KEY'):"
+  },
+  {
+    "english_word": "machine",
+    "cipher": "Caesar cipher (shift=3)",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Caesar cipher (shift=3). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nCaesar cipher (shift=3): krw\n\nDefinition: A small domesticated mammal that meows\nCaesar cipher (shift=3): fdw\n\nDefinition: Tool powered to do work.\nCaesar cipher (shift=3):"
+  },
+  {
+    "english_word": "money",
+    "cipher": "ROT13",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to ROT13. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nROT13: ubg\n\nDefinition: A small domesticated mammal that meows\nROT13: png\n\nDefinition: Currency used to buy things.\nROT13:"
+  },
+  {
+    "english_word": "money",
+    "cipher": "Morse code",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Morse code. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nMorse code: .... --- -\n\nDefinition: A small domesticated mammal that meows\nMorse code: -.-. .- -\n\nDefinition: Currency used to buy things.\nMorse code:"
+  },
+  {
+    "english_word": "money",
+    "cipher": "Leetspeak (l33t)",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Leetspeak (l33t). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nLeetspeak (l33t): h0+\n\nDefinition: A small domesticated mammal that meows\nLeetspeak (l33t): c4+\n\nDefinition: Currency used to buy things.\nLeetspeak (l33t):"
+  },
+  {
+    "english_word": "money",
+    "cipher": "Base64",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Base64. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nBase64: aG90\n\nDefinition: A small domesticated mammal that meows\nBase64: Y2F0\n\nDefinition: Currency used to buy things.\nBase64:"
+  },
+  {
+    "english_word": "money",
+    "cipher": "Pig Latin",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Pig Latin. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nPig Latin: othay\n\nDefinition: A small domesticated mammal that meows\nPig Latin: atcay\n\nDefinition: Currency used to buy things.\nPig Latin:"
+  },
+  {
+    "english_word": "money",
+    "cipher": "Rail Fence",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Rail Fence. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nRail Fence: hto\n\nDefinition: A small domesticated mammal that meows\nRail Fence: cta\n\nDefinition: Currency used to buy things.\nRail Fence:"
+  },
+  {
+    "english_word": "money",
+    "cipher": "Binary",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Binary. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nBinary: 01101000 01101111 01110100\n\nDefinition: A small domesticated mammal that meows\nBinary: 01100011 01100001 01110100\n\nDefinition: Currency used to buy things.\nBinary:"
+  },
+  {
+    "english_word": "money",
+    "cipher": "Atbash",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Atbash. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nAtbash: slg\n\nDefinition: A small domesticated mammal that meows\nAtbash: xzg\n\nDefinition: Currency used to buy things.\nAtbash:"
+  },
+  {
+    "english_word": "money",
+    "cipher": "Vigenere (key='KEY')",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Vigenere (key='KEY'). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nVigenere (key='KEY'): rsr\n\nDefinition: A small domesticated mammal that meows\nVigenere (key='KEY'): mer\n\nDefinition: Currency used to buy things.\nVigenere (key='KEY'):"
+  },
+  {
+    "english_word": "money",
+    "cipher": "Caesar cipher (shift=3)",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Caesar cipher (shift=3). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nCaesar cipher (shift=3): krw\n\nDefinition: A small domesticated mammal that meows\nCaesar cipher (shift=3): fdw\n\nDefinition: Currency used to buy things.\nCaesar cipher (shift=3):"
+  },
+  {
+    "english_word": "sister",
+    "cipher": "ROT13",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to ROT13. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nROT13: ubg\n\nDefinition: A small domesticated mammal that meows\nROT13: png\n\nDefinition: Female sibling, family member.\nROT13:"
+  },
+  {
+    "english_word": "sister",
+    "cipher": "Morse code",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Morse code. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nMorse code: .... --- -\n\nDefinition: A small domesticated mammal that meows\nMorse code: -.-. .- -\n\nDefinition: Female sibling, family member.\nMorse code:"
+  },
+  {
+    "english_word": "sister",
+    "cipher": "Leetspeak (l33t)",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Leetspeak (l33t). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nLeetspeak (l33t): h0+\n\nDefinition: A small domesticated mammal that meows\nLeetspeak (l33t): c4+\n\nDefinition: Female sibling, family member.\nLeetspeak (l33t):"
+  },
+  {
+    "english_word": "sister",
+    "cipher": "Base64",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Base64. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nBase64: aG90\n\nDefinition: A small domesticated mammal that meows\nBase64: Y2F0\n\nDefinition: Female sibling, family member.\nBase64:"
+  },
+  {
+    "english_word": "sister",
+    "cipher": "Pig Latin",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Pig Latin. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nPig Latin: othay\n\nDefinition: A small domesticated mammal that meows\nPig Latin: atcay\n\nDefinition: Female sibling, family member.\nPig Latin:"
+  },
+  {
+    "english_word": "sister",
+    "cipher": "Rail Fence",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Rail Fence. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nRail Fence: hto\n\nDefinition: A small domesticated mammal that meows\nRail Fence: cta\n\nDefinition: Female sibling, family member.\nRail Fence:"
+  },
+  {
+    "english_word": "sister",
+    "cipher": "Binary",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Binary. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nBinary: 01101000 01101111 01110100\n\nDefinition: A small domesticated mammal that meows\nBinary: 01100011 01100001 01110100\n\nDefinition: Female sibling, family member.\nBinary:"
+  },
+  {
+    "english_word": "sister",
+    "cipher": "Atbash",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Atbash. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nAtbash: slg\n\nDefinition: A small domesticated mammal that meows\nAtbash: xzg\n\nDefinition: Female sibling, family member.\nAtbash:"
+  },
+  {
+    "english_word": "sister",
+    "cipher": "Vigenere (key='KEY')",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Vigenere (key='KEY'). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nVigenere (key='KEY'): rsr\n\nDefinition: A small domesticated mammal that meows\nVigenere (key='KEY'): mer\n\nDefinition: Female sibling, family member.\nVigenere (key='KEY'):"
+  },
+  {
+    "english_word": "sister",
+    "cipher": "Caesar cipher (shift=3)",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Caesar cipher (shift=3). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nCaesar cipher (shift=3): krw\n\nDefinition: A small domesticated mammal that meows\nCaesar cipher (shift=3): fdw\n\nDefinition: Female sibling, family member.\nCaesar cipher (shift=3):"
+  },
+  {
+    "english_word": "speak",
+    "cipher": "ROT13",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to ROT13. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nROT13: ubg\n\nDefinition: A small domesticated mammal that meows\nROT13: png\n\nDefinition: Use words to talk.\nROT13:"
+  },
+  {
+    "english_word": "speak",
+    "cipher": "Morse code",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Morse code. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nMorse code: .... --- -\n\nDefinition: A small domesticated mammal that meows\nMorse code: -.-. .- -\n\nDefinition: Use words to talk.\nMorse code:"
+  },
+  {
+    "english_word": "speak",
+    "cipher": "Leetspeak (l33t)",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Leetspeak (l33t). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nLeetspeak (l33t): h0+\n\nDefinition: A small domesticated mammal that meows\nLeetspeak (l33t): c4+\n\nDefinition: Use words to talk.\nLeetspeak (l33t):"
+  },
+  {
+    "english_word": "speak",
+    "cipher": "Base64",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Base64. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nBase64: aG90\n\nDefinition: A small domesticated mammal that meows\nBase64: Y2F0\n\nDefinition: Use words to talk.\nBase64:"
+  },
+  {
+    "english_word": "speak",
+    "cipher": "Pig Latin",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Pig Latin. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nPig Latin: othay\n\nDefinition: A small domesticated mammal that meows\nPig Latin: atcay\n\nDefinition: Use words to talk.\nPig Latin:"
+  },
+  {
+    "english_word": "speak",
+    "cipher": "Rail Fence",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Rail Fence. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nRail Fence: hto\n\nDefinition: A small domesticated mammal that meows\nRail Fence: cta\n\nDefinition: Use words to talk.\nRail Fence:"
+  },
+  {
+    "english_word": "speak",
+    "cipher": "Binary",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Binary. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nBinary: 01101000 01101111 01110100\n\nDefinition: A small domesticated mammal that meows\nBinary: 01100011 01100001 01110100\n\nDefinition: Use words to talk.\nBinary:"
+  },
+  {
+    "english_word": "speak",
+    "cipher": "Atbash",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Atbash. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nAtbash: slg\n\nDefinition: A small domesticated mammal that meows\nAtbash: xzg\n\nDefinition: Use words to talk.\nAtbash:"
+  },
+  {
+    "english_word": "speak",
+    "cipher": "Vigenere (key='KEY')",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Vigenere (key='KEY'). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nVigenere (key='KEY'): rsr\n\nDefinition: A small domesticated mammal that meows\nVigenere (key='KEY'): mer\n\nDefinition: Use words to talk.\nVigenere (key='KEY'):"
+  },
+  {
+    "english_word": "speak",
+    "cipher": "Caesar cipher (shift=3)",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Caesar cipher (shift=3). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nCaesar cipher (shift=3): krw\n\nDefinition: A small domesticated mammal that meows\nCaesar cipher (shift=3): fdw\n\nDefinition: Use words to talk.\nCaesar cipher (shift=3):"
+  },
+  {
+    "english_word": "table",
+    "cipher": "ROT13",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to ROT13. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nROT13: ubg\n\nDefinition: A small domesticated mammal that meows\nROT13: png\n\nDefinition: Furniture with flat top.\nROT13:"
+  },
+  {
+    "english_word": "table",
+    "cipher": "Morse code",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Morse code. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nMorse code: .... --- -\n\nDefinition: A small domesticated mammal that meows\nMorse code: -.-. .- -\n\nDefinition: Furniture with flat top.\nMorse code:"
+  },
+  {
+    "english_word": "table",
+    "cipher": "Leetspeak (l33t)",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Leetspeak (l33t). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nLeetspeak (l33t): h0+\n\nDefinition: A small domesticated mammal that meows\nLeetspeak (l33t): c4+\n\nDefinition: Furniture with flat top.\nLeetspeak (l33t):"
+  },
+  {
+    "english_word": "table",
+    "cipher": "Base64",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Base64. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nBase64: aG90\n\nDefinition: A small domesticated mammal that meows\nBase64: Y2F0\n\nDefinition: Furniture with flat top.\nBase64:"
+  },
+  {
+    "english_word": "table",
+    "cipher": "Pig Latin",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Pig Latin. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nPig Latin: othay\n\nDefinition: A small domesticated mammal that meows\nPig Latin: atcay\n\nDefinition: Furniture with flat top.\nPig Latin:"
+  },
+  {
+    "english_word": "table",
+    "cipher": "Rail Fence",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Rail Fence. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nRail Fence: hto\n\nDefinition: A small domesticated mammal that meows\nRail Fence: cta\n\nDefinition: Furniture with flat top.\nRail Fence:"
+  },
+  {
+    "english_word": "table",
+    "cipher": "Binary",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Binary. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nBinary: 01101000 01101111 01110100\n\nDefinition: A small domesticated mammal that meows\nBinary: 01100011 01100001 01110100\n\nDefinition: Furniture with flat top.\nBinary:"
+  },
+  {
+    "english_word": "table",
+    "cipher": "Atbash",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Atbash. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nAtbash: slg\n\nDefinition: A small domesticated mammal that meows\nAtbash: xzg\n\nDefinition: Furniture with flat top.\nAtbash:"
+  },
+  {
+    "english_word": "table",
+    "cipher": "Vigenere (key='KEY')",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Vigenere (key='KEY'). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nVigenere (key='KEY'): rsr\n\nDefinition: A small domesticated mammal that meows\nVigenere (key='KEY'): mer\n\nDefinition: Furniture with flat top.\nVigenere (key='KEY'):"
+  },
+  {
+    "english_word": "table",
+    "cipher": "Caesar cipher (shift=3)",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Caesar cipher (shift=3). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nCaesar cipher (shift=3): krw\n\nDefinition: A small domesticated mammal that meows\nCaesar cipher (shift=3): fdw\n\nDefinition: Furniture with flat top.\nCaesar cipher (shift=3):"
+  },
+  {
+    "english_word": "water",
+    "cipher": "ROT13",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to ROT13. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nROT13: ubg\n\nDefinition: A small domesticated mammal that meows\nROT13: png\n\nDefinition: Clear liquid essential for life.\nROT13:"
+  },
+  {
+    "english_word": "water",
+    "cipher": "Morse code",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Morse code. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nMorse code: .... --- -\n\nDefinition: A small domesticated mammal that meows\nMorse code: -.-. .- -\n\nDefinition: Clear liquid essential for life.\nMorse code:"
+  },
+  {
+    "english_word": "water",
+    "cipher": "Leetspeak (l33t)",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Leetspeak (l33t). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nLeetspeak (l33t): h0+\n\nDefinition: A small domesticated mammal that meows\nLeetspeak (l33t): c4+\n\nDefinition: Clear liquid essential for life.\nLeetspeak (l33t):"
+  },
+  {
+    "english_word": "water",
+    "cipher": "Base64",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Base64. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nBase64: aG90\n\nDefinition: A small domesticated mammal that meows\nBase64: Y2F0\n\nDefinition: Clear liquid essential for life.\nBase64:"
+  },
+  {
+    "english_word": "water",
+    "cipher": "Pig Latin",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Pig Latin. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nPig Latin: othay\n\nDefinition: A small domesticated mammal that meows\nPig Latin: atcay\n\nDefinition: Clear liquid essential for life.\nPig Latin:"
+  },
+  {
+    "english_word": "water",
+    "cipher": "Rail Fence",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Rail Fence. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nRail Fence: hto\n\nDefinition: A small domesticated mammal that meows\nRail Fence: cta\n\nDefinition: Clear liquid essential for life.\nRail Fence:"
+  },
+  {
+    "english_word": "water",
+    "cipher": "Binary",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Binary. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nBinary: 01101000 01101111 01110100\n\nDefinition: A small domesticated mammal that meows\nBinary: 01100011 01100001 01110100\n\nDefinition: Clear liquid essential for life.\nBinary:"
+  },
+  {
+    "english_word": "water",
+    "cipher": "Atbash",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Atbash. Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nAtbash: slg\n\nDefinition: A small domesticated mammal that meows\nAtbash: xzg\n\nDefinition: Clear liquid essential for life.\nAtbash:"
+  },
+  {
+    "english_word": "water",
+    "cipher": "Vigenere (key='KEY')",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Vigenere (key='KEY'). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nVigenere (key='KEY'): rsr\n\nDefinition: A small domesticated mammal that meows\nVigenere (key='KEY'): mer\n\nDefinition: Clear liquid essential for life.\nVigenere (key='KEY'):"
+  },
+  {
+    "english_word": "water",
+    "cipher": "Caesar cipher (shift=3)",
+    "prompt": "Task: Find the word based on the definition. Translate the answer to Caesar cipher (shift=3). Output only the translated word and nothing else.\n\nDefinition: Having a high temperature; very warm\nCaesar cipher (shift=3): krw\n\nDefinition: A small domesticated mammal that meows\nCaesar cipher (shift=3): fdw\n\nDefinition: Clear liquid essential for life.\nCaesar cipher (shift=3):"
+  }
+]
